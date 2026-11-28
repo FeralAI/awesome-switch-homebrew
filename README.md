@@ -146,6 +146,7 @@ System modules are software that enhance the Switch operating system when using 
 - [sys-ftpd-light](https://github.com/cathery/sys-ftpd-light) - FTP server system module
 - [sys-tune](https://github.com/HookedBehemoth/sys-tune) - Background audio player for the Nintendo switch
 - [MissionControl](https://github.com/ndeadly/MissionControl) - Use controllers from other consoles natively on your Nintendo Switch via Bluetooth
+- [Console Gyro Bridge](https://github.com/Pianist13r/console-gyro-bridge) - Use the Switch OLED's built-in motion sensor in handheld games with an attached Hori Split Pad
 - [nx-btred](https://github.com/plutooo/nx-btred) - nx-btred is a Bluetooth audio driver/redirector for Switch
 
 ### Tesla Overlays
