@@ -147,6 +147,7 @@ System modules are software that enhance the Switch operating system when using 
 - [sys-tune](https://github.com/HookedBehemoth/sys-tune) - Background audio player for the Nintendo switch
 - [MissionControl](https://github.com/ndeadly/MissionControl) - Use controllers from other consoles natively on your Nintendo Switch via Bluetooth
 - [nx-btred](https://github.com/plutooo/nx-btred) - nx-btred is a Bluetooth audio driver/redirector for Switch
+- [Switch Playtime Tracker](https://github.com/gowithme-club/switch-playtime-tracker) - Records every play session and uploads it to a gowithme.club profile, with hours per game and a playtime notification after each game
 
 ### Tesla Overlays
 
