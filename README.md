@@ -135,6 +135,7 @@ All homebrew listed below is compatible with Atmosphère. Note that a lot of the
 - [NXThemes Installer](https://github.com/exelix11/SwitchThemeInjector) - Switch theme manager
 - [Payload Launcher](https://github.com/suchmememanyskill/Payload_Launcher) - Reboot to payload utility with a nice user interface
 - [uLaunch](https://github.com/XorTroll/uLaunch) - Custom, open-source qlaunch (Nintendo Switch HOME menu) replacement/reimplementation
+- [Keymorph](https://keymorph.app) - Windows app enabling native keyboard and mouse on Nintendo Switch without console modifications. Supports per-game sensitivity and button mapping.
 
 ### System Modules
 
@@ -190,3 +191,4 @@ demanding systems like Sony PSP and Nintendo DS, standalone emulators like PPSSP
 - [Chiaki](https://git.sr.ht/~thestr4ng3r/chiaki) - PS4/PS5 remote play client
 - [Moonlight-NX](https://github.com/rock88/moonlight-nx) - Game streaming for PCs with NVIDIA graphics cards
 - [SKyNX](https://github.com/DevL0rd/SkyNX) - PC game streaming
+
