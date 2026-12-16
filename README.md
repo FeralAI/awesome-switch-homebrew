@@ -115,6 +115,7 @@ These packages allow usage of alternate operating systems on the Switch.
 - [L4T Ubuntu](https://gbatemp.net/threads/l4t-ubuntu-a-fully-featured-linux-on-your-switch.537301/) - Ubuntu Linux based on NVIDIA's Linux for Tegra project
 - [Lakka](https://lakka-switch.github.io/documentation/) - L4T Ubuntu build focused on emulation using RetroArch as the frontend
 - [LineageOS](https://forum.xda-developers.com/t/rom-unofficial-switchroot-android-10.4229761/) - LineageOS (Android) for Nintendo Switch
+- [Gold VM Manager](https://goldvmmanager.com) - Native macOS GUI that provisions Tart VMs on Apple Silicon, giving homebrew devs isolated Linux environments where AI coding agents can run and rebuild sandboxes in seconds.
 
 ## Homebrew
 
