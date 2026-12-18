@@ -134,6 +134,7 @@ All homebrew listed below is compatible with Atmosphère. Note that a lot of the
 - [NX-Shell](https://github.com/joel16/NX-Shell) - File manager
 - [NXThemes Installer](https://github.com/exelix11/SwitchThemeInjector) - Switch theme manager
 - [Payload Launcher](https://github.com/suchmememanyskill/Payload_Launcher) - Reboot to payload utility with a nice user interface
+- [SWizardNeo](https://github.com/SSStingg/SWizardNeo) - Open-source macOS app to transfer files and install games on Nintendo Switch via MTP, DBIbackend, FTP and Hekate USB
 - [uLaunch](https://github.com/XorTroll/uLaunch) - Custom, open-source qlaunch (Nintendo Switch HOME menu) replacement/reimplementation
 
 ### System Modules
